@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking - Idly Kadai</title>
+  <link rel="stylesheet" href="index.css" >
+</head>
+<body>
+  <h1 id="movie-title">🎬 Idly Kadai</h1>
+
+  <div class="legend">
+    <div><span class="seat gray"></span> Available</div>
+    <div><span class="seat green"></span> Selected</div>
+    <div><span class="seat red"></span> Booked</div>
+  </div>
+
+  <div id="seat-container" class="seat-container"></div>
+
+  <div class="info">
+    <p>Seats Selected: <span id="count">0</span></p>
+    <p>Total Amount: ₹<span id="total">0</span></p>
+  </div>
+
+  <button id="bookBtn">Book Now</button>
+  <div class="seat-info">
+  <p>🎟️ Booked Seats: <span id="bookedCount">0</span></p>
+  <p>🪑 Available Seats: <span id="availableCount">0</span></p>
+</div>
+
+<script>
+    let movieKey="movie1";
+</script>
+  <script src="booking.js"></script>
+</body>
+</html>

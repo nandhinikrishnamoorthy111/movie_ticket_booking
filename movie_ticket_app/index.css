@@ -1,0 +1,178 @@
+
+    body {
+        font-family: "Poppins", sans-serif;
+        background-color: #000000;
+        color: white;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+   
+    h1 {
+        font-size: 4rem;
+        margin-top: 25px;
+        color: #bafcbf;
+        letter-spacing: 2px;
+        
+    }
+
+    /* quote */
+    h3 {
+        color: #d9ffd9;
+        font-style: italic;
+        font-size: 1.1rem;
+        margin-bottom: 40px;
+        
+    }
+
+   
+    .movie1 {
+        display: inline-block;
+        width: 220px;
+        margin: 20px;
+        padding: 15px;
+        background-color: #c0f6c3;
+        border-radius: 15px;
+        box-shadow: 3px 4px 5px green;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    
+    .movie1:hover {
+        transform: scale(1.07);
+        box-shadow: 3px 4px 5px green;
+    }
+
+  /*images of movie*/
+    .movie1 img {
+        width: 100%;
+        height: 300px;
+        border-radius: 10px;
+        object-fit: cover;
+        margin-bottom: 10px;
+        transition: transform 0.3s;
+    }
+
+    .movie1:hover img {
+        transform: scale(1.05);
+    }
+
+    /* Movie Details */
+    .movie1 p {
+        margin: 6px 0;
+        font-size: 0.95rem;
+        color: #000000;
+        font-style: bold;
+    }
+
+    
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #121212;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+#movie-title {
+    font-size: 2.5rem;
+    margin: 25px 0 15px 0;
+    color: #bafcbf;
+   
+}
+
+/* Legend for seats */
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.legend div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.seat {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.gray { background: gray; }       /* Available */
+.green { background: limegreen; } /* Selected */
+.red { background: crimson; }     /* Booked */
+
+/* Seat Container Grid */
+.seat-container {
+    display: grid;
+    grid-template-columns: repeat(10, 40px);
+    gap: 20px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+/* Seat Box */
+.seat-box {
+    width: 40px;
+    height: 40px;
+    background: gray;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+
+.seat-box.selected {
+    background: limegreen;
+}
+
+.seat-box.booked {
+    background: crimson;
+    cursor: not-allowed;
+}
+
+/* Info */
+.info {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* Book Button */
+button#bookBtn {
+    background: #147434;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+button#bookBtn:hover {
+    background: #0097a7;
+}
+
+.seat-box {
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  background-color: gray;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.seat-box.selected { background-color: green; }
+.seat-box.booked { background-color: rgb(235, 47, 47); cursor: not-allowed; }
